@@ -1,3 +1,5 @@
+> **No longer maintained.** This repository is no longer maintained. The live site is at https://digitaleducationsafety.org. Active development now happens in the [foundation monorepo on GitLab](https://gitlab.com/desf-group/foundation).
+
 # Digital Education & Safety Foundation
 
 ![Digital Education & Safety Foundation Logo](assets/img/logo.jpg)
